@@ -1,17 +1,21 @@
-Detail Description Of TSAK Commands!!!
+ Detail Description Of TSAK Commands!!!
 
 ## dumpFollowerIDs
-This command dumps a twitter user's followers IDs, screen name, followers count, and friends count to the given output file. The number of followers are subjected to Twitter rate limits.
+This command dumps twitter user's followers IDs to the given output file. The number of followers are subjected to Twitter rate limits.
 ### Options
-**-uname:**<br>
-Target User Twitter ScreenName.<br>
+* `-uname`<br>
+twitter user screen name<br>
 
-**`-o`**<br>
-Optional name of the output file to which the target user follower will be dumped.<br>
+* `-uid`<br>
+twitter user id<br>
 
-**`-limit`**<br>
+* `-o`<br>
+optional output file name to which follower IDs will be dumped.<br>
+
+* `-limit`<br>
 Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpFollowerIDs -uname screen_name -limit 1 -o followerIDs.txt`<br>OR<br>
+`tsak dumpFollowerIDs -uid 101010111 -limit 1 -o followerIDs.txt`<br>
 
-
-* **-uname:**
-description
+<br>
