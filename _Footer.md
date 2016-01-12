@@ -1,1 +1,1 @@
-:copyright: 2016 someorg.somewhere
+:copyright: 2016 someorg.somewhere details [setup](somewhere.something.com)
